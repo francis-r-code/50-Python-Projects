@@ -17,5 +17,4 @@ Create a program that will allow users to specify a string and a Caesar Cipher k
 * **Indexes:** This project allowed me to strengthen my skills with indexes since I had to ensure that my result from my calculations with the modulo operator gave me the correct letter when encoding or decoding a string.
 
 ## 🎥 Demo
-
-https://github.com/user-attachments/assets/cf2423f7-49ce-4d00-ba37-f9714cd31512
+https://github.com/user-attachments/assets/734e00f6-b74f-49e5-9644-8d6104d65fc5
