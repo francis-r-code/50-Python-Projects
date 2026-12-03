@@ -20,3 +20,4 @@ Create a program that allows users to:
 ```
 pip install pandas matplotlib
 ```
+https://github.com/user-attachments/assets/602ed8f4-e45d-4bd9-9ccd-7078d94076b8
