@@ -1,6 +1,7 @@
 # Time API
 
 A Python program written to understand API calls & requests, f-strings, and error handling.
+
 To see how I coded the program, check out the [coding session's YouTube video!](https://youtu.be/V_P2nUfvCWs)
 
 ## 🎯 Objective
