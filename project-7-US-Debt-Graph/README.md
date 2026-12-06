@@ -1,9 +1,6 @@
 # US Debt Grapher
 
 A program written in Python to work with more complex Matplotlib graphs and learn more about Pandas and requests.
-
-To see how I coded the program, check out the [coding session's YouTube video!](https://youtu.be/V_P2nUfvCWs)
-
 ## 🎯 Objective
 Create a program that allows users to specify a start and end date and display a graph of the total public U.S. debt for those ranges.
 
