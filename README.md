@@ -2,7 +2,7 @@
 
 **Objective:** Complete at least one small Python project a week until 50 projects are completed total.
 
-**Progress: 8/50 Completed**
+**Progress: 9/50 Completed**
 
 This is a project I have decided to take upon to grow my Python programming skills in order to become a competent AI/ML
 engineer. By completing this project, I aim to grow my problem-solving and programming skills without relying on AI to
@@ -37,3 +37,4 @@ Each project will be numbered and contained in its own folder, containing:
 6. [Time API](./project-6-Time-API/)
 7. [U.S. Debt Grapher](./project-7-US-Debt-Graph)
 8. [U.S. Debt Regression](./project-8-US-Debt-Regression)
+9. [Height and Weight Predictor](./project-9-Height-and-Weight-Predictor)
