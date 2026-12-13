@@ -1,4 +1,4 @@
-# US Debt Grapher
+# US Debt Graph
 
 A program written in Python to work with more complex Matplotlib graphs and learn more about Pandas and requests.
 
