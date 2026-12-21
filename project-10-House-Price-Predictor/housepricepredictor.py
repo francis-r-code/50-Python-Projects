@@ -39,7 +39,7 @@ price_regression = Pipeline(
     ],
 )
 
-# Fit data and test accuracy
+# Fit data and test accuracyD
 price_regression.fit(price_train_x, price_train_y)
 price_regression_accuracy = price_regression.score(price_test_x, price_test_y)
 print(f"House Price Regression accuracy: {price_regression_accuracy}")

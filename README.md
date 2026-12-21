@@ -2,7 +2,7 @@
 
 **Objective:** Complete at least one small Python project a week until 50 projects are completed total.
 
-**Progress: 9/50 Completed**
+**Progress: 10/50 Completed**
 
 This is a project I have decided to take upon to grow my Python programming skills in order to become a competent AI/ML
 engineer. By completing this project, I aim to grow my problem-solving and programming skills without relying on AI to
@@ -29,12 +29,13 @@ Each project will be numbered and contained in its own folder, containing:
 
 ## ✅ Completed Projects
 
-1. [To-Do List](./project-1-To_Do_List/)
-2. [Random Password Generator](./project-2-Random_Password_Generator/)
-3. [Caesar Cipher](./project-3-Caesar-Cipher/)
-4. [Dice Roller](./project-4-Dice-Roller)
-5. [Biostats Grapher](./project-5-Biostats-Grapher)
-6. [Time API](./project-6-Time-API/)
-7. [U.S. Debt Grapher](./project-7-US-Debt-Graph)
-8. [U.S. Debt Regression](./project-8-US-Debt-Regression)
-9. [Height and Weight Predictor](./project-9-Height-and-Weight-Predictor)
+1. [To-Do List](./project-01-To_Do_List/)
+2. [Random Password Generator](./project-02-Random_Password_Generator/)
+3. [Caesar Cipher](./project-03-Caesar-Cipher/)
+4. [Dice Roller](./project-04-Dice-Roller)
+5. [Biostats Grapher](./project-05-Biostats-Grapher)
+6. [Time API](./project-06-Time-API/)
+7. [U.S. Debt Grapher](./project-07-US-Debt-Graph)
+8. [U.S. Debt Regression](./project-08-US-Debt-Regression)
+9. [Height and Weight Predictor](./project-09-Height-and-Weight-Predictor)
+10. [House Price Predictor](project-10-House-Price-Predictor)
