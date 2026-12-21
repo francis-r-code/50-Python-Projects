@@ -27,3 +27,4 @@ command:*
 ```
 pip install matplotlib pandas scikit-learn
 ```
+https://github.com/user-attachments/assets/92332e94-a77e-4297-a8ad-f27f1df28bc0
