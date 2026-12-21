@@ -1,4 +1,4 @@
-# Height and Weight Predictor
+# House Price Predictor
 
 A program written in Python to learn further understand Scikit-Learn and training models with multiple features. Dataset
 obtained [here](https://github.com/ywchiu/riii/blob/master/data/house-prices.csv).
