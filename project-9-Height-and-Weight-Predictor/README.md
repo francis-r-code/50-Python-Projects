@@ -28,3 +28,4 @@ command:*
 ```
 pip install matplotlib pandas numpy scikit-learn
 ```
+https://github.com/user-attachments/assets/ab3046ba-8008-4b29-84fc-47a7df8fb767
